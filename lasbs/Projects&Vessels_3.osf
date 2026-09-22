@@ -1,0 +1,32 @@
+[__World_Agent Object]
+__Ontology FileName=D:\uni\master\1 semster\МИС\Лабораторные работы\Projects&Vessels_3.ocl
+[Project_1]
+__Physical Element Name=Project
+CargoWeight=1000
+Account=1 000.00 ?
+X=0
+Y=0
+[Project_2]
+__Physical Element Name=Project
+CargoWeight=2000
+Account=1 500.00 ?
+X=0
+Y=0
+[Vessel_1]
+__Physical Element Name=Vessel
+MaxWeight=1000
+CruiseTime=5
+X=0
+Y=0
+[Vessel_2]
+__Physical Element Name=Vessel
+MaxWeight=2000
+CruiseTime=6
+X=0
+Y=0
+[Vessel_3]
+__Physical Element Name=Vessel
+MaxWeight=2500
+CruiseTime=10
+X=0
+Y=0

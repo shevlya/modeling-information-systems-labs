@@ -1,0 +1,29 @@
+[__World_Agent Object]
+__Ontology FileName=D:\uni\master\1 semster\МИС\Лабораторные работы\Projects&Programmers_1.ocl
+[Project_1]
+__Physical Element Name=Project
+Cost=1 000.00 ?
+Min Experience=2
+X=29
+Y=10
+[Project_2]
+__Physical Element Name=Project
+Cost=5 000.00 ?
+Min Experience=5
+X=38
+Y=10
+[Programmer_1]
+__Physical Element Name=Programmer
+Experience=15
+X=0
+Y=0
+[Programmer_2]
+__Physical Element Name=Programmer
+Experience=5
+X=0
+Y=0
+[Programmer_3]
+__Physical Element Name=Programmer
+Experience=2
+X=0
+Y=0
