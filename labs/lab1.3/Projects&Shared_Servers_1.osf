@@ -1,0 +1,30 @@
+[__World_Agent Object]
+__Ontology FileName=D:\uni\master\1 semster\mis\labs\lab1.3\Projects&Shared_Servers.ocl
+[Project_1]
+__Physical Element Name=Project
+ProjectName=Project_1
+ProjectVolume=3
+CurrentFee=30.00 ?
+ProjectServerName=Server_1
+X=13
+Y=20
+[Project_2]
+__Physical Element Name=Project
+ProjectName=Project_2
+ProjectVolume=5
+CurrentFee=50.00 ?
+ProjectServerName=Server_1
+X=28
+Y=20
+[Server_1]
+__Physical Element Name=Server
+ServerName=Server_1
+RentFee=10.00 ?
+ServerVolume=10
+ServerLoad=8
+ServerFreeVolume=2
+ServerAccount=80.00 ?
+UsageLevel=80
+X=21
+Y=14
+ProjectNames=Project_1, Project_2
