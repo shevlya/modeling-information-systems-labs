@@ -2,92 +2,92 @@
 __Ontology FileName=D:\uni\master\1 semster\mis\labs\lab1.1\Passengers&Routes.ocl
 [Passengers_1]
 __Physical Element Name=Passengers
-X=10
-Y=9
-AvailableAmount=1 500,00 ?
+X=9
+Y=12
+AvailableAmount=1 500.00 ?
 RequiredTravelTime=15
 PassengerDestination=A
 [Passengers_2]
 __Physical Element Name=Passengers
-X=19
-Y=9
-AvailableAmount=2 000,00 ?
+X=18
+Y=12
+AvailableAmount=2 000.00 ?
 RequiredTravelTime=20
 PassengerDestination=B
 [Passengers_3]
 __Physical Element Name=Passengers
-X=31
-Y=9
-AvailableAmount=1 800,00 ?
+X=33
+Y=12
+AvailableAmount=1 800.00 ?
 RequiredTravelTime=18
 PassengerDestination=C
 [Passengers_4]
 __Physical Element Name=Passengers
 X=1
-Y=9
-AvailableAmount=2 500,00 ?
+Y=12
+AvailableAmount=2 500.00 ?
 RequiredTravelTime=22
 PassengerDestination=D
 [Route_1]
 __Physical Element Name=Route
-X=5
-Y=22
-TravelCost=1 400,00 ?
+X=2
+Y=18
+TravelCost=1 400.00 ?
 TravelTime=10
 RouteDestination=A
 [Route_2]
 __Physical Element Name=Route
-X=15
+X=7
 Y=22
-TravelCost=1 000,00 ?
+TravelCost=1 000.00 ?
 TravelTime=14
 RouteDestination=A
 [Route_3]
 __Physical Element Name=Route
-X=26
-Y=21
-TravelCost=1 800,00 ?
+X=14
+Y=22
+TravelCost=1 800.00 ?
 TravelTime=20
 RouteDestination=B
 [Route_4]
 __Physical Element Name=Route
-X=36
-Y=16
-TravelCost=1 900,00 ?
+X=26
+Y=21
+TravelCost=1 900.00 ?
 TravelTime=17
 RouteDestination=B
 [Route_5]
 __Physical Element Name=Route
-X=31
-Y=3
-TravelCost=1 700,00 ?
+X=36
+Y=17
+TravelCost=1 700.00 ?
 TravelTime=18
 RouteDestination=C
 [Route_6]
 __Physical Element Name=Route
-X=19
-Y=3
-TravelCost=1 750,00 ?
+X=38
+Y=12
+TravelCost=1 750.00 ?
 TravelTime=17
 RouteDestination=C
 [Route_7]
 __Physical Element Name=Route
-X=7
-Y=3
-TravelCost=2 200,00 ?
+X=28
+Y=5
+TravelCost=2 200.00 ?
 TravelTime=21
 RouteDestination=D
 [Route_8]
 __Physical Element Name=Route
-X=2
-Y=16
-TravelCost=2 500,00 ?
+X=14
+Y=5
+TravelCost=2 500.00 ?
 TravelTime=19
 RouteDestination=D
 [Route_9]
 __Physical Element Name=Route
-X=38
-Y=9
-TravelCost=1 500,00 ?
+X=3
+Y=5
+TravelCost=1 500.00 ?
 TravelTime=20
 RouteDestination=C
