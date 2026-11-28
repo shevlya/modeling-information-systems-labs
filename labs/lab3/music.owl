@@ -1,0 +1,952 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.music.com/ontologies/music.owl#"
+     xml:base="http://www.music.com/ontologies/music.owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.music.com/ontologies/music.owl">
+        <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Онтология видов музыкальных произведений</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#hasDifficulty -->
+
+    <owl:ObjectProperty rdf:about="http://www.music.com/ontologies/music.owl#hasDifficulty"/>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#hasGenre -->
+
+    <owl:ObjectProperty rdf:about="http://www.music.com/ontologies/music.owl#hasGenre">
+        <owl:inverseOf rdf:resource="http://www.music.com/ontologies/music.owl#isGenreOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+        <rdfs:range rdf:resource="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#hasInstrument -->
+
+    <owl:ObjectProperty rdf:about="http://www.music.com/ontologies/music.owl#hasInstrument">
+        <owl:inverseOf rdf:resource="http://www.music.com/ontologies/music.owl#isInstrumentOf"/>
+        <rdfs:domain rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+        <rdfs:range rdf:resource="http://www.music.com/ontologies/music.owl#MusicalInstrument"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#isGenreOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.music.com/ontologies/music.owl#isGenreOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+        <rdfs:range rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#isInstrumentOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.music.com/ontologies/music.owl#isInstrumentOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.music.com/ontologies/music.owl#MusicalInstrument"/>
+        <rdfs:range rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#hasDurationValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.music.com/ontologies/music.owl#hasDurationValue"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Accordion -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Accordion">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#KeyboardInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#AlternativeRock -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#AlternativeRock">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Rock"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Ballet -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Ballet">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#WindInstrument"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Baroque -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Baroque">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Classical"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Bassoon -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Bassoon">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#WindInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Bebop -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Bebop">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Jazz"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#BrassInstrument -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#BrassInstrument">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Cello -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Cello">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#CelticFolk -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#CelticFolk">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Folk"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Clarinet -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Clarinet">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#WindInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Classical -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Classical">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Concerto -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Concerto">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#KeyboardInstrument"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Cornet -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Cornet">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#BrassInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#CountryFolk -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#CountryFolk">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Folk"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Cymbal -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Cymbal">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#PercussionInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#DancePop -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#DancePop">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Pop"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#DoubleBass -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#DoubleBass">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Drum -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Drum">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#PercussionInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Easy -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Easy">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#ListOfDifficultyValues"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#ElectroPop -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#ElectroPop">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Pop"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Flute -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Flute">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#WindInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Folk -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Folk">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#FrenchHorn -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#FrenchHorn">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#BrassInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Fusion -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Fusion">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Jazz"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Hard -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Hard">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#ListOfDifficultyValues"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#HardRock -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#HardRock">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Rock"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Harp -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Harp">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Harpsichord -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Harpsichord">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#KeyboardInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Jazz -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Jazz">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#KeyboardInstrument -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#KeyboardInstrument">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#ListOfDifficultyValues -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#ListOfDifficultyValues">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#ListOfValues"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#ListOfValues -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#ListOfValues"/>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#LongMusicalWork -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#LongMusicalWork">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasDurationValue"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+        <owl:disjointWith rdf:resource="http://www.music.com/ontologies/music.owl#ShortMusicalWork"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Medium -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Medium">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#ListOfDifficultyValues"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Modern -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Modern">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Classical"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#MusicGenre -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#MusicalInstrument -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#MusicalInstrument"/>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#MusicalWork -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#MusicalWork">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasDurationValue"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Oboe -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Oboe">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#WindInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Opera -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Opera">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                        <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#PercussionInstrument"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                        <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                        <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#WindInstrument"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Organ -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Organ">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#KeyboardInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#PercussionInstrument -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#PercussionInstrument">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Piano -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Piano">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#KeyboardInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Pop -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Pop">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#PunkRock -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#PunkRock">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Rock"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Rock -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Rock">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Romantic -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Romantic">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Classical"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Saxophone -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Saxophone">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#WindInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#ShortMusicalWork -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#ShortMusicalWork">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasDurationValue"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000</xsd:maxExclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#SlavicFolk -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#SlavicFolk">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Folk"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Sonata -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Sonata">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                        <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#KeyboardInstrument"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasDifficulty"/>
+                <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#Hard"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#StringInstrument -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#StringInstrument">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Swing -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Swing">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Jazz"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Symphony -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Symphony">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.music.com/ontologies/music.owl#hasInstrument"/>
+                <owl:someValuesFrom rdf:resource="http://www.music.com/ontologies/music.owl#WindInstrument"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#SynthPop -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#SynthPop">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#Pop"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Synthesizer -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Synthesizer">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#KeyboardInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Timpani -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Timpani">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#PercussionInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Triangle -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Triangle">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#PercussionInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Trombone -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Trombone">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#BrassInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Trumpet -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Trumpet">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#BrassInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Tuba -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Tuba">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#BrassInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Viola -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Viola">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Violin -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Violin">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Virtuoso -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Virtuoso">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#ListOfDifficultyValues"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#WindInstrument -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#WindInstrument">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#MusicalInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Xylophone -->
+
+    <owl:Class rdf:about="http://www.music.com/ontologies/music.owl#Xylophone">
+        <rdfs:subClassOf rdf:resource="http://www.music.com/ontologies/music.owl#PercussionInstrument"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#Carmen -->
+
+    <owl:NamedIndividual rdf:about="http://www.music.com/ontologies/music.owl#Carmen">
+        <rdf:type rdf:resource="http://www.music.com/ontologies/music.owl#Opera"/>
+        <hasDurationValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7200</hasDurationValue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#FourSeasons -->
+
+    <owl:NamedIndividual rdf:about="http://www.music.com/ontologies/music.owl#FourSeasons">
+        <rdf:type rdf:resource="http://www.music.com/ontologies/music.owl#Concerto"/>
+        <hasDurationValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1200</hasDurationValue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#MoonlightSonata -->
+
+    <owl:NamedIndividual rdf:about="http://www.music.com/ontologies/music.owl#MoonlightSonata">
+        <rdf:type rdf:resource="http://www.music.com/ontologies/music.owl#Sonata"/>
+        <hasDurationValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">900</hasDurationValue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#SwanLake -->
+
+    <owl:NamedIndividual rdf:about="http://www.music.com/ontologies/music.owl#SwanLake">
+        <rdf:type rdf:resource="http://www.music.com/ontologies/music.owl#Ballet"/>
+        <hasDurationValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2700</hasDurationValue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.music.com/ontologies/music.owl#SymphonyNo5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.music.com/ontologies/music.owl#SymphonyNo5">
+        <rdf:type rdf:resource="http://www.music.com/ontologies/music.owl#Symphony"/>
+        <hasDurationValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1800</hasDurationValue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Accordion"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Harpsichord"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Organ"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Piano"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Synthesizer"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#AlternativeRock"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#HardRock"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#PunkRock"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Ballet"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Concerto"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Opera"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Symphony"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Baroque"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Modern"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Romantic"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Bassoon"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Clarinet"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Flute"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Oboe"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Saxophone"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Bebop"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Fusion"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Swing"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#BrassInstrument"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#KeyboardInstrument"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#PercussionInstrument"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#StringInstrument"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#WindInstrument"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Cello"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#DoubleBass"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Harp"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Viola"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Violin"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#CelticFolk"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#CountryFolk"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#SlavicFolk"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Classical"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Folk"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Jazz"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Pop"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Rock"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Cornet"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#FrenchHorn"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Trombone"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Trumpet"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Tuba"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Cymbal"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Drum"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Timpani"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Triangle"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Xylophone"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#DancePop"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#ElectroPop"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#SynthPop"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Easy"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Hard"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Medium"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#Virtuoso"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#MusicGenre"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#MusicalInstrument"/>
+            <rdf:Description rdf:about="http://www.music.com/ontologies/music.owl#MusicalWork"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+
